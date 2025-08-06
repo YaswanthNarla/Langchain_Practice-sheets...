@@ -1,0 +1,7 @@
+# Langchain Core
+Langchain
+langchain-Core
+#OpenAi Integration
+langchain-openai
+openai
+streamlit
